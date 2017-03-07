@@ -11,7 +11,7 @@ $ brew install pcre libtool
 $ brew install homebrew/apache/httpd24
 $ httpd -v
 Server version: Apache/2.4.9 (Unix)
-Server built:   Jun  3 2014 16:11:3`
+Server built:   Jun  3 2014 16:11:3
 ```
 ### PHP installation
 ```bash
