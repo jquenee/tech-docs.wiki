@@ -1,1 +1,0 @@
-Install ownCloud in MacOS
