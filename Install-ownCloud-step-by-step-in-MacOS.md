@@ -31,7 +31,22 @@ $ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
 ```bash
 $ sudo vi /usr/local/etc/apache2/2.4/httpd.conf
 ```
+```text
+## php70 module
+LoadModule php7_module        /usr/local/Cellar/php70/7.0.15_8/libexec/apache2/libphp7.so
 
+## Import Apache user must be the same as ownCloud user
+User <userId>
+Group daemon
+
+# Secure (SSL/TLS) connections
+Include /usr/local/etc/apache2/2.4/extra/httpd-ssl.conf
+```
+```bash
+$ sudo vi /usr/local/etc/apache2/2.4/httpd-ssl.conf
+```
+```text
+```
 
 ### ownCloud installation
 
