@@ -18,7 +18,20 @@ Server built:   Jun  3 2014 16:11:3`
 $ brew install homebrew/php/php70 --with-httpd24
 ```
 
+### Apache settings
+* Create SSL certificate
+```bash
+$ openssl genrsa -des3 -out server.key 1024
+$ openssl req -new -key server.key -out server.csr
+$ cp server.key server.key.org
+$ openssl rsa -in server.key.org -out server.key
+$ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
+```
 * Apache setting
 ```bash
 $ sudo vi /usr/local/etc/apache2/2.4/httpd.conf
 ```
+
+
+### ownCloud installation
+
