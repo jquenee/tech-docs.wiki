@@ -1,1 +1,1 @@
-Welcome to the tech-docs wiki!
+Install ownCloud step by step in MacOS
