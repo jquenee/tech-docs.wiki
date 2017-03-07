@@ -33,7 +33,7 @@ $ sudo vi /usr/local/etc/apache2/2.4/httpd.conf
 ```
 ```text
 ## php70 module
-LoadModule php7_module        /usr/local/Cellar/php70/7.0.15_8/libexec/apache2/libphp7.so
+LoadModule php7_module /usr/local/Cellar/php70/7.0.15_8/libexec/apache2/libphp7.so
 
 ## Import Apache user must be the same as ownCloud user
 User <userId>
@@ -45,8 +45,55 @@ Include /usr/local/etc/apache2/2.4/extra/httpd-ssl.conf
 ```bash
 $ sudo vi /usr/local/etc/apache2/2.4/httpd-ssl.conf
 ```
-```text
+```xml
+<VirtualHost *:8443>
+
+<FilesMatch \.php$>
+    SetHandler application/x-httpd-php
+</FilesMatch>
+
+Header always set Strict-Transport-Security "max-age=15552000; includeSubDomains"
+
+SSLEngine on
+SSLCertificateFile "/usr/local/etc/apache2/2.4/certs/server.crt"
+SSLCertificateKeyFile "/usr/local/etc/apache2/2.4/certs/server.key"
+
+SSLVerifyClient None
+
+ServerName owncloud.local
+# DirectoryIndex index.php
+DocumentRoot <path>/owncloud/
+<Directory <path>/owncloud/>
+	Options Indexes FollowSymLinks MultiViews
+	AllowOverride all
+	Require all granted
+</Directory>
+
+BrowserMatch "MSIE [2-5]" \
+         nokeepalive ssl-unclean-shutdown \
+         downgrade-1.0 force-response-1.0
+
+  # Log files
+  ErrorLog "/var/log/apache2/error.log"
+  CustomLog "/var/log/apache2/access.log" common
+
+</VirtualHost> 
 ```
 
 ### ownCloud installation
+* download owncloud: https://download.owncloud.org/community/owncloud-9.1.4.zip
+* extract zip file
+```bash
+$ 7z x owncloud-9.1.4.zip
+```
 
+### Start ownCloud
+* Stop MacOS Apache version
+```bash
+$ sudo /usr/sbin/apachectl stop
+```
+* Start brew Apache version
+```bash
+$ sudo /usr/local/Cellar/httpd24/2.4.25/bin/apachectl start
+```
+* Login: https://127.0.0.1:8443/index.php
