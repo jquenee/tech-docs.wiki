@@ -22,7 +22,8 @@ Bus 002 Device 004: ID 045e:028e Microsoft Corp. Xbox360 Controller
 ```
 Check the driver is loaded
 ```bash
-lsmod | grep xpad
+lsmod | grep -E "xpad|joydev"
+joydev                 28672  0
 xpad                   40960  0
 ff_memless             20480  1 xpad
 ```
