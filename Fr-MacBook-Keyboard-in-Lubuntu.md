@@ -1,4 +1,6 @@
-/etc/default/keyboard
+Based on: Lubuntu 18.04.1,xmodmap 1.0.9
+```bash
+cat /etc/default/keyboard
 # KEYBOARD CONFIGURATION FILE
 # Consult the keyboard(5) manual page.
 XKBMODEL="macbook79"
@@ -8,3 +10,4 @@ XKBVARIANT=""
 XKBOPTIONS="altwin:ctrl_win"
 
 BACKSPACE="guess"
+```
