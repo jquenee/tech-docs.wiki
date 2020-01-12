@@ -1,5 +1,6 @@
 Based on: Lubuntu 18.04.1,xmodmap 1.0.9
 
+# Installation
 Set the correct default keyboard settings
 ```bash
 cat /etc/default/keyboard
@@ -25,6 +26,7 @@ cat .bashrc
 ...
 xmodmap ~/.xmodmaprc
 ```
+# Debug
 To check the current mapping
 ```bash
 xmodmap -pke
