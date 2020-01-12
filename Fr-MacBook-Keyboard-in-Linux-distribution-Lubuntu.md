@@ -27,6 +27,12 @@ cat .bashrc
 xmodmap ~/.xmodmaprc
 ```
 # Debug
+To check keyboard tech detail and connection
+```bash
+lsusb
+Bus 002 Device 005: ID 05ac:0250 Apple, Inc. Aluminium Keyboard (ISO)
+Bus 002 Device 003: ID 05ac:1006 Apple, Inc. Hub in Aluminum Keyboard
+```
 To check the current mapping
 ```bash
 xmodmap -pke
