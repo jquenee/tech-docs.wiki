@@ -30,3 +30,4 @@ ff_memless             20480  1 xpad
 # Useful links
 https://www.8bitdo.com/n30pro-2/
 https://github.com/paroj/xpad
+https://doc.ubuntu-fr.org/joystick
