@@ -1,0 +1,18 @@
+Based on: Lubuntu 18.04.1, xpad kernel module 5.0.0-37
+
+# Installation
+* Set N30Pro in xinput (xbox device mode) / hold X+start
+* Install X-Box pad driver
+```bash
+# /etc/modules: kernel modules to load at boot time.
+#
+# This file contains the names of kernel modules that should be loaded
+# at boot time, one per line. Lines beginning with "#" are ignored.
+
+# ID 045e:028e Microsoft Corp. Xbox360 Controller
+# Work fine with N30pro
+xpad
+```
+# Useful links
+https://www.8bitdo.com/n30pro-2/
+https://github.com/paroj/xpad
