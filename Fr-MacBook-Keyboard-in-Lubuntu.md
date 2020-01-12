@@ -1,4 +1,6 @@
 Based on: Lubuntu 18.04.1,xmodmap 1.0.9
+
+Set the correct default keyboard settings
 ```bash
 cat /etc/default/keyboard
 # KEYBOARD CONFIGURATION FILE
@@ -10,4 +12,16 @@ XKBVARIANT=""
 XKBOPTIONS="altwin:ctrl_win"
 
 BACKSPACE="guess"
+```
+Remap the wrong default mapping keys "@" and "<"
+```bash 
+cat.xmodmaprc 
+keycode 94 = at numbersign
+keycode 49 = less greater
+```
+Set this new mapping at each startup
+```bash
+cat .bashrc
+...
+xmodmap ~/.xmodmaprc
 ```
