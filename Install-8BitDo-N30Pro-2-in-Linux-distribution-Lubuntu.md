@@ -20,6 +20,12 @@ Check the device connection and mode
 lsusb
 Bus 002 Device 004: ID 045e:028e Microsoft Corp. Xbox360 Controller
 ```
+Check the driver is loaded
+```bash
+lsmod | grep xpad
+xpad                   40960  0
+ff_memless             20480  1 xpad
+```
 # Useful links
 https://www.8bitdo.com/n30pro-2/
 https://github.com/paroj/xpad
