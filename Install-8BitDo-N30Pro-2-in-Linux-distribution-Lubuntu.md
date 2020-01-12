@@ -74,3 +74,4 @@ Enter effect number, -1 to exit
 * https://github.com/paroj/xpad
 * https://doc.ubuntu-fr.org/joystick
 * https://doc.ubuntu-fr.org/jscal-jstest
+* https://askubuntu.com/questions/1139960/how-to-enable-a-vibration-in-a-pc-gamepad-in-xubuntu-18-10
