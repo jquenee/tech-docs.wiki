@@ -14,6 +14,12 @@ cat /etc/modules
 # Work fine with N30pro
 xpad
 ```
+# Debug
+Check the device connection and mode
+```bash
+lsusb
+Bus 002 Device 004: ID 045e:028e Microsoft Corp. Xbox360 Controller
+```
 # Useful links
 https://www.8bitdo.com/n30pro-2/
 https://github.com/paroj/xpad
