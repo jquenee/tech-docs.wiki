@@ -36,6 +36,6 @@ To capture keycode info
 xev | awk -F'[ )]+' '/^KeyPress/ { a[NR+2] } NR in a { printf "%-3s %s\n", $5, $8 }'
 ```
 # Useful links
-https://www.google.com/search?client=ubuntu&channel=fs&q=Super_L+xmodmap&ie=utf-8&oe=utf-8
-http://debian-facile.org/doc:environnements:x11:xmodmap
-https://wiki.archlinux.org/index.php/Keyboard_input
+* https://www.google.com/search?client=ubuntu&channel=fs&q=Super_L+xmodmap&ie=utf-8&oe=utf-8
+* http://debian-facile.org/doc:environnements:x11:xmodmap
+* https://wiki.archlinux.org/index.php/Keyboard_input
