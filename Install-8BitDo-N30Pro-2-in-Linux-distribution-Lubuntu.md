@@ -27,6 +27,11 @@ joydev                 28672  0
 xpad                   40960  0
 ff_memless             20480  1 xpad
 ```
+Calibrate gamepad
+```bash
+sudo apt install jstest-gtk
+jstest-gtk
+```
 # Useful links
 https://www.8bitdo.com/n30pro-2/
 https://github.com/paroj/xpad
