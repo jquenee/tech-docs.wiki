@@ -16,7 +16,7 @@ BACKSPACE="guess"
 ```
 Remap the wrong default mapping keys "@" and "<"
 ```bash 
-cat.xmodmaprc 
+cat .xmodmaprc 
 keycode 94 = at numbersign
 keycode 49 = less greater
 ```
