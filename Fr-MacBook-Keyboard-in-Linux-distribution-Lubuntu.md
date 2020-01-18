@@ -54,3 +54,4 @@ xev | awk -F'[ )]+' '/^KeyPress/ { a[NR+2] } NR in a { printf "%-3s %s\n", $5, $
 * https://wiki.archlinux.org/index.php/xmodmap
 * http://debian-facile.org/doc:environnements:x11:xmodmap
 * https://wiki.archlinux.org/index.php/Keyboard_input
+* https://manpages.ubuntu.com/manpages/precise/man1/setxkbmap.1.html
