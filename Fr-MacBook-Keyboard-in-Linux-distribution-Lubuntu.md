@@ -1,4 +1,4 @@
-Based on: Lubuntu 18.04.1,xmodmap 1.0.9
+Based on: Lubuntu 18.04.1 and 19.04, xmodmap 1.0.9, VMWare 11.5
 
 # Installation
 Set the correct default keyboard settings
@@ -26,6 +26,7 @@ cat .bashrc
 ...
 xmodmap ~/.xmodmaprc
 ```
+Caution in VMWare env, we must set "Mac Profile" keyboard in order to not mess up the setting
 # Debug
 To check keyboard tech detail and connection
 ```bash
