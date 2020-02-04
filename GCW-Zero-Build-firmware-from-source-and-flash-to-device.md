@@ -17,7 +17,7 @@ sudo apt install python mercurial
 ```
 Clone buildroot OpenDingux repository (with fixed issues not taken in account yet)
 ```
-git clone --depth 1 -b od-gcw0-test https://github.com/jquenee/buildroot.git
+git clone --depth 1 -b opendingux https://github.com/jquenee/buildroot.git
 ```
 Start the compilation
 ```
