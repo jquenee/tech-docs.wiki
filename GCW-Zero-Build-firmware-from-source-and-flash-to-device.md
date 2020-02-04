@@ -23,6 +23,7 @@ Start the compilation
 ```
 cd buildroot
 sudo chmod 777 /opk
+export CONFIG=gcw0
 ./rebuild.sh
 ```
 Check rootfs.squashfs structure
