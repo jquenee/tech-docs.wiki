@@ -15,9 +15,9 @@ Install tools for doing the compilation
 ```
 sudo apt install python mercurial
 ```
-Clone buildroot OpenDingux repository (with fixed issues not taken in account yet)
+Clone buildroot OpenDingux repository
 ```
-git clone --depth 1 -b opendingux https://github.com/jquenee/buildroot.git
+git clone --depth 1 -b opendingux https://github.com/OpenDingux/buildroot.git
 ```
 Start the compilation
 ```
