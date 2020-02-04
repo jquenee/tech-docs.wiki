@@ -109,6 +109,10 @@ Check gcw0-update-*.opk structure
 ```
 unsquashfs -l output/gcw0-update-*.opk
 ```
+# Upgrade GCW Zero
+* scp gcw0-update-*.opk to apps/
+* open OS Update
+* update
 # Useful links and resources
 * http://www.gcw-zero.com/
 * https://github.com/gcwnow/linux/wiki
