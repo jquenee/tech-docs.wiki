@@ -19,13 +19,9 @@ Clone buildroot OpenDingux repository (with fixed issues not taken in account ye
 ```
 git clone --depth 1 -b od-gcw0-test https://github.com/jquenee/buildroot.git
 ```
-Prepare the environment before to start compilation 
-```
-cd buildroot
-vim rebuild.sh # replace rs90 by gcw0
-```
 Start the compilation
 ```
+cd buildroot
 sudo chmod 777 /opk
 ./rebuild.sh
 ```
