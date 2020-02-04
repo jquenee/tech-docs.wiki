@@ -104,9 +104,21 @@ Check gcw0-update-*.opk structure
 unsquashfs -l output/gcw0-update-*.opk
 ```
 # Upgrade GCW Zero
-* scp gcw0-update-*.opk to apps/
-* open OS Update
-* update
+* plug gcw0 in usb to your computer
+* backup your files
+```
+scp -r root@10.1.1.2:/media/data gcw0-backup
+```
+* upload the updater
+```
+scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
+```
+* restart gcw0 console
+* open OS Update app
+# Recovery GCW Zero
+* press reset button
+* hold X+Y buttons
+* upload working updater
 # Useful links and resources
 * http://www.gcw-zero.com/
 * https://github.com/gcwnow/linux/wiki
