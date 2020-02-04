@@ -15,16 +15,14 @@ Install tools for doing the compilation
 ```
 sudo apt install python mercurial
 ```
-Clone buildroot OpenDingux repository
+Clone buildroot OpenDingux repository (with fixed issues not taken in account yet)
 ```
-git clone --depth 1 -b od-gcw0-test https://github.com/OpenDingux/buildroot.git
+git clone --depth 1 -b od-gcw0-test https://github.com/jquenee/buildroot.git
 ```
-Prepare the environment before to start compilation (fix some issues not taken in account yet)
+Prepare the environment before to start compilation 
 ```
 cd buildroot
 vim rebuild.sh # replace rs90 by gcw0
-cp 0001-cmake-compilation-libopk.patch buildroot/package/libopk
-cp 0001-cmake-compilation-gmenu2x.patch buildroot/package/gmenu2x
 ```
 Start the compilation
 ```
