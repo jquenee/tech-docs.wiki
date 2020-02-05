@@ -13,7 +13,7 @@ For updating GCW Zero, we need to generate lot of different binary files as
 ## That step will output gcw0-toolchain and rootfs.squashfs
 Install tools for doing the compilation
 ```
-sudo apt install python mercurial make gcc g++ patch git curl
+sudo apt install python mercurial make gcc g++ patch git curl m4
 ```
 Clone buildroot OpenDingux repository
 ```
