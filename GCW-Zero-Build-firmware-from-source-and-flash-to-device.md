@@ -124,3 +124,4 @@ scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
 * http://www.gcw-zero.com/
 * https://github.com/gcwnow/linux/wiki
 * https://github.com/gcwnow/ingenic-boot/wiki
+* https://buildroot.org/downloads/manual/manual.html
