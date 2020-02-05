@@ -1,4 +1,4 @@
-Based on: lubuntu-19.05 64bit, gcc 8.3.0
+Based on: lubuntu-19.10 64bit
 
 # Introduction
 For updating GCW Zero, we need to generate lot of different binary files as
@@ -13,7 +13,7 @@ For updating GCW Zero, we need to generate lot of different binary files as
 ## That step will output gcw0-toolchain and rootfs.squashfs
 Install tools for doing the compilation
 ```
-sudo apt install python mercurial
+sudo apt install python mercurial make gcc
 ```
 Clone buildroot OpenDingux repository
 ```
