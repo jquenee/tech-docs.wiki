@@ -22,7 +22,7 @@ git clone --depth 1 -b opendingux https://github.com/OpenDingux/buildroot.git
 Start the compilation
 ```
 cd buildroot
-sudo chmod 777 /opk
+sudo chmod 777 /opt
 export CONFIG=gcw0
 ./rebuild.sh
 ```
