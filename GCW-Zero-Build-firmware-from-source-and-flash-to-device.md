@@ -126,3 +126,4 @@ scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
 * https://github.com/gcwnow/ingenic-boot/wiki
 * https://buildroot.org/downloads/manual/manual.html
 * http://www.linuxfromscratch.org/lfs/view/stable/
+* http://wiki.maemo.org/Ubiboot
