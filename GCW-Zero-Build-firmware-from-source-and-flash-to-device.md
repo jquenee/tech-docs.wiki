@@ -17,7 +17,7 @@ sudo apt install python mercurial make gcc g++ patch git curl m4
 ```
 Clone buildroot OpenDingux repository
 ```
-git clone --depth 1 -b opendingux https://github.com/OpenDingux/buildroot.git
+git clone --depth 1 -b od-2020.01 https://github.com/OpenDingux/buildroot.git
 ```
 Start the compilation
 ```
