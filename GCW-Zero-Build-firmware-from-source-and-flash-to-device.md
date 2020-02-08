@@ -116,6 +116,10 @@ scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
 ```
 * restart gcw0 console
 * open OS Update app
+# Known Issues
+* buildroot compilation failed where filesystem is hosted in remote (e.g. sshfs)
+* GCW USB communication is not stable from VMWare OS (e.i. ingenic-boot)
+* Opendingux lower than 4.5 needs to be upgraded manually, see the following procedure: https://github.com/gcwnow/linux/wiki
 # Recovery GCW Zero
 ## Simple procedure
 * press reset button
