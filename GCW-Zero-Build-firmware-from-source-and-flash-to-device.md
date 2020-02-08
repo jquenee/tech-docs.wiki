@@ -140,4 +140,5 @@ scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
 * https://buildroot.org/downloads/manual/manual.html
 * http://www.linuxfromscratch.org/lfs/view/stable/
 * https://blog.filippo.io/converting-a-partition-image-to-a-bootable-disk-image/
+* http://www.gcw-zero.com/news.php?id=13 (qemu package)
 * http://prizma.bmstu.ru/~exmortis/posts/2015-05-02-gcw0-qemu.html
