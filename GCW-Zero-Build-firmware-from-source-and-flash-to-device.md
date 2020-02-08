@@ -120,6 +120,7 @@ scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
 * buildroot compilation failed where filesystem is hosted in remote (e.g. sshfs)
 * GCW USB communication is not stable from VMWare OS (e.i. ingenic-boot)
 * Opendingux lower than 4.5 needs to be upgraded manually, see the following procedure: https://github.com/gcwnow/linux/wiki
+* Low level GCW battery can crash USB update procedure (e.i. ingenic-boot). Plug to power-supply.
 # Recovery GCW Zero
 ## Soft procedure
 * press reset button
@@ -128,7 +129,7 @@ scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
 ## Hardcore procedure
 * https://github.com/gcwnow/ingenic-boot/wiki
 ## Very Hardcore procedure
-* open gcw device
+* open gcw device: https://www.youtube.com/watch?v=RDTiTtX1aYg
 * remove SD card
 * flash SD card with binary bootable image (TODO)
 # Useful links and resources
