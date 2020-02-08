@@ -117,9 +117,16 @@ scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
 * restart gcw0 console
 * open OS Update app
 # Recovery GCW Zero
+## Simple procedure
 * press reset button
 * hold X+Y buttons
 * upload working updater
+## Hardcore procedure
+* https://github.com/gcwnow/ingenic-boot/wiki
+## Very Hardcore procedure
+* open gcw device
+* remove SD card
+* flash SD card with binary bootable image (TODO)
 # Useful links and resources
 * http://www.gcw-zero.com/
 * https://github.com/gcwnow/linux/wiki
