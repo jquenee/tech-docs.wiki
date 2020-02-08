@@ -134,6 +134,7 @@ scp gcw0-update-*.opk root@10.1.1.2:/media/data/apps
 * flash SD card with binary bootable image (TODO)
 # Useful links and resources
 * http://www.gcw-zero.com/
+* https://vak.dreamwidth.org/511087.html
 * https://github.com/gcwnow/linux/wiki
 * https://github.com/gcwnow/ingenic-boot/wiki
 * https://buildroot.org/downloads/manual/manual.html
