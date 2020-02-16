@@ -17,7 +17,7 @@ sudo apt install python mercurial make gcc g++ patch git curl m4
 ```
 Clone buildroot OpenDingux repository
 ```
-git clone --depth 1 -b od-2020.01 https://github.com/OpenDingux/buildroot.git
+git clone --depth 1 -b opendingux https://github.com/OpenDingux/buildroot.git
 ```
 Update the configuration to use gzip instead of zstd
 ```
@@ -52,7 +52,7 @@ sudo apt install flex bison openssl libssl-dev u-boot-tools
 ```
 Clone linux kernel OpenDingux repository
 ```
-git clone --depth 1 -b jz-5.3-gcw0 https://github.com/OpenDingux/linux.git
+git clone --depth 1 -b jz-5.5-gcw0 https://github.com/OpenDingux/linux.git
 ```
 Include gcw0-toolchain into PATH
 ```
@@ -63,6 +63,11 @@ Compile the kernel
 cd linux
 make ARCH=mips gcw0_defconfig
 make ARCH=mips CROSS_COMPILE=mipsel-gcw0-linux-uclibc- uzImage.bin
+```
+Add device tree into boot kernel image
+```
+mv uzImage.bin uzImage.bin.org
+cat uzImage.bin.org ./arch/mips/boot/dts/ingenic/gcw0.dtb > uzImage.bin
 ```
 Compile the modules (drivers)
 ```
