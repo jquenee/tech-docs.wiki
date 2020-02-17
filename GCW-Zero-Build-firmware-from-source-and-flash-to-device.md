@@ -52,7 +52,7 @@ sudo apt install flex bison openssl libssl-dev u-boot-tools
 ```
 Clone linux kernel OpenDingux repository
 ```
-git clone --depth 1 -b jz-5.5-gcw0 https://github.com/OpenDingux/linux.git
+git clone --depth 1 -b jz-5.3-gcw0 https://github.com/OpenDingux/linux.git
 ```
 Include gcw0-toolchain into PATH
 ```
