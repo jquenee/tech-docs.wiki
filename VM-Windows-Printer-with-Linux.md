@@ -85,6 +85,12 @@ default         _gateway        0.0.0.0         UG    0      0        0 br0
 192.168.1.0     0.0.0.0         255.255.255.0   U     0      0        0 br0
 ```
 # Start VM Windows
+* check KVM support
+```
+$ sudo kvm-ok
+INFO: Your CPU does not support KVM extensions
+KVM acceleration can NOT be used
+```
 * start VM with KVM (optimized)
 ```
 sudo qemu-system-x86_64 -m 4096 -enable-kvm -cpu host -smp 2 -nic tap,ifname=tap0,mac=00:00:00:00:00:01 win7.qcow2
