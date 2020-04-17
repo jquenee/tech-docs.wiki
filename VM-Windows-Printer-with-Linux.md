@@ -87,7 +87,15 @@ default         _gateway        0.0.0.0         UG    0      0        0 br0
 # Start VM Windows
 * start VM
 ```
-sudo qemu-system-x86_64 -m 4096 -nic tap,ifname=tap0,mac=00:00:00:00:00:01 win7.qcow2
+sudo qemu-system-x86_64 -m 4096 -enable-kvm -cpu host -smp 2 -nic tap,ifname=tap0,mac=00:00:00:00:00:01 win7.qcow2
 ```
 * install network printer (follow classic windows printer instruction)
 * VM Windows should have local network IP as 192.168.1.201 in our example
+# Useful links
+* https://gist.github.com/extremecoders-re/e8fd8a67a515fee0c873dcafc81d811c
+* https://wiki.qemu.org/Documentation/Networking
+* https://www.qemu.org/2018/05/31/nic-parameter/
+* https://www.linux-kvm.org/page/Networking
+* https://brezular.com/2011/06/19/bridging-qemu-image-to-the-real-network-using-tap-interface/
+* https://ahelpme.com/linux/howto-do-qemu-full-virtualization-with-bridged-networking/
+* https://people.gnome.org/~markmc/qemu-networking.html
