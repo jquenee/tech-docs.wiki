@@ -10,7 +10,7 @@ qemu-img create -f qcow2 win7.qcow2 40G
 ```
 * install win7 iso
 ```
-qemu-system-x86_64 -m 4096 -cdrom Windows7Ultimate.iso -boot d win7.qcow2
+qemu-system-x86_64 -m 4096 -cdrom Windows7.iso -boot d win7.qcow2
 ```
 # Set NetWork Bridge from Host (Linux) to Guess (VM Windows)
 * clear IP from physical interface (ens33)
