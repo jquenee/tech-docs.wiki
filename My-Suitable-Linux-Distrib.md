@@ -28,7 +28,7 @@ cp -r /media/sr0/slax /media/sda/
 /media/sda1/slax/boot/bootinst.sh
 reboot
 ```
-* set the keyboard
+* set the keyboard layout 
 ```
 dpkg-reconfigure keyboard-configuration
 service keyboard-setup restart
