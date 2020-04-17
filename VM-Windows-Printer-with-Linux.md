@@ -1,7 +1,7 @@
 Based on: lubuntu-19.10-desktop-amd64.iso
 # Prerequisites 
 ```
-sudo apt install qemu qemu-utils qemu-system-x86 bridge-utils uml-utilities
+sudo apt install qemu qemu-utils qemu-system-x86 qemu-kvm bridge-utils uml-utilities
 ```
 # Create QEMU VM
 * create VM image
