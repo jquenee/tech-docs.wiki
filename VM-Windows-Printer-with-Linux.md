@@ -85,9 +85,13 @@ default         _gateway        0.0.0.0         UG    0      0        0 br0
 192.168.1.0     0.0.0.0         255.255.255.0   U     0      0        0 br0
 ```
 # Start VM Windows
-* start VM
+* start VM with KVM (optimized)
 ```
 sudo qemu-system-x86_64 -m 4096 -enable-kvm -cpu host -smp 2 -nic tap,ifname=tap0,mac=00:00:00:00:00:01 win7.qcow2
+```
+* start VM without KVM (slower)
+```
+sudo qemu-system-x86_64 -m 4096 -smp 2 -nic tap,ifname=tap0,mac=00:00:00:00:00:01 win7.qcow2
 ```
 * install network printer (follow classic windows printer instruction)
 * VM Windows should have local network IP as 192.168.1.201 in our example
