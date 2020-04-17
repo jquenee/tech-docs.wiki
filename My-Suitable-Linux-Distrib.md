@@ -32,6 +32,8 @@ reboot
 ```
 dpkg-reconfigure keyboard-configuration
 service keyboard-setup restart
+echo "setxkbmap fr" >> ~/.bashrc
+reboot
 ```
 # Linux Game Desktop
 TODO
