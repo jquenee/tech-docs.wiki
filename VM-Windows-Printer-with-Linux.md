@@ -3,6 +3,17 @@ Based on: lubuntu-19.10-desktop-amd64.iso
 ```
 sudo apt install qemu qemu-utils qemu-system-x86 qemu-kvm bridge-utils uml-utilities cpu-checker
 ```
+# Architecture
+``` 
+ +------------------------+                 +----------------------+
+ |   Linux (Host)         |                 |   Printer            |
+ |   192.168.1.200        |                 |    192.168.1.203     |
+ |   +-----------------+  |                 +---------^------------+
+ |   | Windows (Guess) |  |                           |
+ |   | 192.168.1.201   |------------------------------+
+ +---+-----------------+--+                                      
+       
+```
 # Create QEMU VM
 * create VM image
 ```
