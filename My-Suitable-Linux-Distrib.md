@@ -4,7 +4,8 @@
 * Keyboard MacProfile
 Package selections
 ```
-sudo apt autoremove lxde lubuntu-desktop firefox xul-ext-ubufox ark xscreensaver libreoffice-*
+sudo apt autoremove ark libreoffice-* skanlite
+sudo apt autoremove lxde lubuntu-desktop firefox xul-ext-ubufox xscreensaver
 sudo apt update
 sudo apt upgrade
 sudo apt install net-tools openssh-server sshfs htop unar unzip zip p7zip-full
