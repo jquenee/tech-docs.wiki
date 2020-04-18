@@ -1,4 +1,8 @@
 Based on: lubuntu-19.10-desktop-amd64.iso
+# Introduction
+When printer in Linux is supported and no equivalent driver is enabled, we have the only choice to host VM windows for running this driver. Usually, Postscript printer is well supported in Linux. Unlike GDI printer which often requires specific driver.
+First, please be sure the driver is not available here: https://www.openprinting.org/drivers/
+
 # Prerequisites 
 ```
 sudo apt install qemu qemu-utils qemu-system-x86 qemu-kvm bridge-utils uml-utilities cpu-checker
