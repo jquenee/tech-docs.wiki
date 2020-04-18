@@ -1,6 +1,6 @@
 Based on: lubuntu-19.10-desktop-amd64.iso
 # Introduction
-When printer in Linux is supported and no equivalent driver is enabled, we have the only choice to host VM windows for running this driver. Usually, Postscript printer is well supported in Linux. Unlike GDI printer which often requires specific driver.
+When printer in Linux is not supported and no equivalent driver is enabled, the only choice we have is to host VM windows for running this driver. Usually, Postscript printer is well supported in Linux. Unlike GDI printer which often requires specific driver.
 First, please be sure the driver is not available here: https://www.openprinting.org/drivers/
 
 # Prerequisites 
