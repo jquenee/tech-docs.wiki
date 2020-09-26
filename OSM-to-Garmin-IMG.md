@@ -33,7 +33,7 @@ ref=* [0x02 resolution 20]
 ```
 * Convert OSM file to IMG within TYP definition
 ```
-java -jar mkgmap.jar --gmapsupp --description="domain" --transparent --style-file=./examples/styles/default ../domain.osm mapnik.typ
+java -jar mkgmap.jar --gmapsupp --description="domain" --transparent --style-file=./examples/styles/default domain.osm mapnik.typ
 ```
 * Copy new gmapsupp.img into Garmin device
 # Useful links
