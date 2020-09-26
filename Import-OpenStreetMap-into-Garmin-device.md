@@ -7,3 +7,4 @@
 * http://www.ridetoexplore.fr/installer-garmin-basecamp/
 * https://www.garmin.com/fr-FR/software/basecamp/
 * https://www.freizeitkarte-osm.de/garmin/en/france.html
+* https://sourceforge.net/projects/qlandkartegt/files/qlandkartegt/QLandkarteGT%201.8.1/
