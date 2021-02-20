@@ -36,4 +36,15 @@ echo "setxkbmap fr" >> ~/.bashrc
 reboot
 ```
 # Linux Game Desktop
-TODO
+
+
+```
+sudo dpkg --add-architecture i386
+wget -nc https://dl.winehq.org/wine-builds/winehq.key && sudo apt-key add winehq.key
+sudo apt-add-repository "deb https://dl.winehq.org/wine-builds/ubuntu/ $(lsb_release -sc) main"
+sudo apt update
+sudo apt install --install-recommends winehq-stable
+sudo apt-get install winbind
+sudo apt-get install ubuntu-restricted-extras
+sudo apt-get install libavcodec58 libav-tools ffmpeg
+```
