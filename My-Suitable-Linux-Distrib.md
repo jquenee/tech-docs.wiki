@@ -47,4 +47,5 @@ sudo apt install --install-recommends winehq-stable
 sudo apt-get install winbind
 sudo apt-get install ubuntu-restricted-extras
 sudo apt-get install libavcodec58 libav-tools ffmpeg
+winetricks -q dotnet40
 ```
